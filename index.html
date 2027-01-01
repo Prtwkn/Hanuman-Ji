@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Hanuman Chalisa | Prtwkn</title>
+    <link rel="shortcut icon" href="https://res.cloudinary.com/futwerun/image/upload/v1798785393/hanumanji-pic.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="hero-card">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="hero-eyebrow">
+                <span class="hero-dot" aria-hidden="true">•</span>
+                <span class="hero-sub-bn">পাঠ ও শ্রবণ সংকলন</span>
+                <span class="hero-dot" aria-hidden="true">•</span>
+            </div>
+            <div class="hero-center">
+                <span class="om-mark" aria-hidden="true">ॐ</span>
+                <div class="hero-titles">
+                    <h1 class="hero-title">Shri Hanuman Chalisa</h1>
+                    <p class="hero-subtitle">হনুমান চালীসা ও সংকট মোচন হনুমান্ অষ্টকম্</p>
+                </div>
+                <span class="om-mark" aria-hidden="true">ॐ</span>
+            </div>
+            <div class="hero-divider" aria-hidden="true">
+                <span></span>
+                <i class="ri-sparkling-2-line"></i>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <aside class="toc">
+            <div class="toc-heading">
+                <i class="ri-list-check"></i>
+                <h2>পাঠসূচি</h2>
+            </div>
+            <div class="toc-group">
+                <h3>ভজন ও শ্রবণ</h3>
+                <a href="#bhajan-player">ভজন শুনুন</a>
+            </div>
+            <div class="toc-group">
+                <h3>হনুমান চালীসা</h3>
+                <a href="#chalisa-doha">প্রথম দোহা</a>
+                <a href="#chalisa-chaupai">চৌপাঈ</a>
+                <a href="#chalisa-final-doha">শেষ দোহা</a>
+            </div>
+            <div class="toc-group">
+                <h3>সংকট মোচন হনুমান্ অষ্টকম্</h3>
+                <a href="#ashtak-doha">দোহা</a>
+                <a href="#ashtak-final-doha">শেষ দোহা</a>
+            </div>
+            <div class="toc-note">পাঠের সময় মন শান্ত ও একাগ্র রাখুন।</div>
+        </aside>
+        <section class="audio-section" id="bhajan-player">
+            <div class="audio-header">
+                <h2><i class="ri-music-2-line"></i> ভজন শ্রবণ</h2>
+                <p class="audio-sub">নিচের যেকোনো ভজন নির্বাচন করে শুনুন</p>
+            </div>
+            <div class="track-list">
+                <button class="track-btn active" type="button" data-title="শ্রী হনুমান চালীসা" data-src="https://res.cloudinary.com/futwerun/video/upload/v1798785352/hanuman-chaisa.mp3">
+                    <span class="track-info">
+                        <i class="ri-disc-line"></i>
+                        <span>শ্রী হনুমান চালীসা</span>
+                    </span>
+                    <span class="track-status">নির্বাচিত</span>
+                </button>
+                <button class="track-btn" type="button" data-title="সীতা রাম (সঙ্কীর্তন)" data-src="https://res.cloudinary.com/futwerun/video/upload/v1798784859/sita_ram.mp3">
+                    <span class="track-info">
+                        <i class="ri-disc-line"></i>
+                        <span>সীতা রাম</span>
+                    </span>
+                    <span class="track-status">শুনুন</span>
+                </button>
+            </div>
+            <div class="player-bar">
+                <button id="playPauseBtn" class="play-btn" type="button" aria-label="Play or Pause">
+                    <i class="ri-play-fill"></i>
+                </button>
+                <div class="player-mid">
+                    <div class="player-meta">
+                        <span id="currentTrackTitle">শ্রী হনুমান চালীসা</span>
+                        <span id="timeDisplay">0:00 / 0:00</span>
+                    </div>
+                    <input id="progressBar" type="range" min="0" max="100" value="0" aria-label="Audio progress">
+                </div>
+                <button id="muteBtn" class="icon-btn" type="button" aria-label="Mute or Unmute">
+                    <i class="ri-volume-up-line"></i>
+                </button>
+            </div>
+            <audio id="bhajanAudio" preload="metadata"></audio>
+        </section>
+        <section class="chalisa">
+            <div class="upper">
+                <h2>হনুমান্ চালীসা</h2>
+                <h3 id="chalisa-doha">দোহা</h3>
+                <p>
+                    শ্রী গুরু চরণ সরোজ রজ নিজমন মুকুর সুধারি । <br>
+                    বরণৌ রঘুবর বিমলযশ জো দাযক ফলচারি ॥ <br>
+                    বুদ্ধিহীন তনুজানিকৈ সুমিরৌ পবন কুমার । <br>
+                    বল বুদ্ধি বিদ্য়া দেহু মোহি হরহু কলেশ বিকার ॥
+                </p>
+                <h3 id="chalisa-chaupai">চৌপাঈ</h3>
+                <p class="r-chalisa">
+                    জয় হনুমান জ্ঞান গুণ সাগর । <br>
+                    জয় কপীশ তিহু লোক উজাগর ॥ 1 ॥
+                    <br><br>
+                    রামদূত অতুলিত বলধামা । <br>
+                    অংজনি পুত্র পবনসুত নামা ॥ 2 ॥
+                    <br><br>
+                    মহাবীর বিক্রম বজরংগী । <br>
+                    কুমতি নিবার সুমতি কে সংগী ॥ 3 ॥
+                    <br><br>
+                    কংচন বরণ বিরাজ সুবেশা । <br>
+                    কানন কুংডল কুংচিত কেশা ॥ 4 ॥
+                    <br><br>
+                    হাথবজ্র ঔ ধ্বজা বিরাজৈ । [ঔরু] <br>
+                    কাংধে মূংজ জনেবূ সাজৈ ॥ 5 ॥
+                    <br><br>
+                    শংকর সুবন কেসরী নংদন । [শংকর স্বয়ং] <br>
+                    তেজ প্রতাপ মহাজগ বংদন ॥ 6 ॥
+                    <br><br>
+                    বিদ্য়াবান গুণী অতি চাতুর । <br>
+                    রাম কাজ করিবে কো আতুর ॥ 7 ॥
+                    <br><br>
+                    প্রভু চরিত্র সুনিবে কো রসিয়া । <br>
+                    রামলখন সীতা মন বসিয়া ॥ 8 ॥
+                    <br><br>
+                    সূক্ষ্ম রূপধরি সিযহি দিখাবা । <br>
+                    বিকট রূপধরি লংক জলাবা ॥ 9 ॥
+                    <br><br>
+                    ভীম রূপধরি অসুর সংহারে । <br>
+                    রামচংদ্র কে কাজ সংবারে ॥ 10 ॥
+                    <br><br>
+                    লায় সংজীবন লখন জিয়ায়ে । <br>
+                    শ্রী রঘুবীর হরষি উরলায়ে ॥ 11 ॥
+                    <br><br>
+                    রঘুপতি কীন্হী বহুত বডায়ী (ঈ) । <br>
+                    তুম মম প্রিয় ভরত সম ভায়ী ॥ 12 ॥
+                    <br><br>
+                    সহস্র বদন তুম্হরো যশগাবৈ । <br>
+                    অস কহি শ্রীপতি কংঠ লগাবৈ ॥ 13 ॥
+                    <br><br>
+                    সনকাদিক ব্রহ্মাদি মুনীশা । <br>
+                    নারদ শারদ সহিত অহীশা ॥ 14 ॥
+                    <br><br>
+                    যম কুবের দিগপাল জহাং তে । <br>
+                    কবি কোবিদ কহি সকে কহাং তে ॥ 15 ॥
+                    <br><br>
+                    তুম উপকার সুগ্রীবহি কীন্হা । <br>
+                    রাম মিলায় রাজপদ দীন্হা ॥ 16 ॥
+                    <br><br>
+                    তুম্হরো মংত্র বিভীষণ মানা । <br>
+                    লংকেশ্বর ভয়ে সব জগ জানা ॥ 17 ॥
+                    <br><br>
+                    যুগ সহস্র যোজন পর ভানূ । <br>
+                    লীল্য়ো তাহি মধুর ফল জানূ ॥ 18 ॥
+                    <br><br>
+                    প্রভু মুদ্রিকা মেলি মুখ মাহী । <br>
+                    জলধি লাংঘি গয়ে অচরজ নাহী ॥ 19 ॥
+                    <br><br>
+                    দুর্গম কাজ জগত কে জেতে । <br>
+                    সুগম অনুগ্রহ তুম্হরে তেতে ॥ 20 ॥
+                    <br><br>
+                    রাম দুআরে তুম রখবারে । <br>
+                    হোত ন আজ্ঞা বিনু পৈসারে ॥ 21 ॥
+                    <br><br>
+                    সব সুখ লহৈ তুম্হারী শরণা । <br>
+                    তুম রক্ষক কাহূ কো ডর না ॥ 22 ॥
+                    <br><br>
+                    আপন তেজ সম্হারো আপৈ । <br>
+                    তীনোং লোক হাংক তে কাংপৈ ॥ 23 ॥
+                    <br><br>
+                    ভূত পিশাচ নিকট নহি আবৈ । <br>
+                    মহবীর জব নাম সুনাবৈ ॥ 24 ॥
+                    <br><br>
+                    নাসৈ রোগ হরৈ সব পীরা । <br>
+                    জপত নিরংতর হনুমত বীরা ॥ 25 ॥
+                    <br><br>
+                    সংকট সে হনুমান ছুডাবৈ । <br>
+                    মন ক্রম বচন ধ্য়ান জো লাবৈ ॥ 26 ॥
+                    <br><br>
+                    সব পর রাম তপস্বী রাজা । <br>
+                    তিনকে কাজ সকল তুম সাজা ॥ 27 ॥
+                    <br><br>
+                    ঔর মনোরথ জো কোয়ি লাবৈ । <br>
+                    তাসু অমিত জীবন ফল পাবৈ ॥ 28 ॥
+                    <br><br>
+                    চারো যুগ প্রতাপ তুম্হারা । <br>
+                    হৈ পরসিদ্ধ জগত উজিয়ারা ॥ 29 ॥
+                    <br><br>
+                    সাধু সংত কে তুম রখবারে । <br>
+                    অসুর নিকংদন রাম দুলারে ॥ 30 ॥
+                    <br><br>
+                    অষ্টসিদ্ধি নব নিধি কে দাতা । <br>
+                    অস বর দীন্হ জানকী মাতা ॥ 31 ॥
+                    <br><br>
+                    রাম রসাযন তুম্হারে পাসা । <br>
+                    সদা রহো রঘুপতি কে দাসা ॥ 32 ॥ [সাদ রহো]
+                    <br><br>
+                    তুম্হরে ভজন রামকো পাবৈ । <br>
+                    জন্ম জন্ম কে দুখ বিসরাবৈ ॥ 33 ॥
+                    <br><br>
+                    অংত কাল রঘুপতি পুরজায়ী । [রঘুবর] <br>
+                    জহাং জন্ম হরিভক্ত কহায়ী ॥ 34 ॥
+                    <br><br>
+                    ঔর দেবতা চিত্ত ন ধরয়ী । <br>
+                    হনুমত সেয়ি সর্ব সুখ করয়ী ॥ 35 ॥
+                    <br><br>
+                    সংকট ক(হ)টৈ মিটৈ সব পীরা । <br>
+                    জো সুমিরৈ হনুমত বল বীরা ॥ 36 ॥
+                    <br><br>
+                    জৈ জৈ জৈ হনুমান গোসায়ী । <br>
+                    কৃপা করহু গুরুদেব কী নায়ী ॥ 37 ॥
+                    <br><br>
+                    যহ শত বার পাঠ কর কোয়ী । [জো] <br>
+                    ছূটহি বংদি মহা সুখ হোয়ী ॥ 38 ॥
+                    <br><br>
+                    জো যহ পডৈ হনুমান চালীসা । <br>
+                    হোয় সিদ্ধি সাখী গৌরীশা ॥ 39 ॥
+                    <br><br>
+                    তুলসীদাস সদা হরি চেরা । <br>
+                    কীজৈ নাথ হৃদয় মহ ডেরা ॥ 40 ॥
+                </p>
+                <hr>
+                <h3 id="chalisa-final-doha">শেষ দোহা</h3>
+                <p class="chalisa-doha">
+                    পবন তনয় সংকট হরণ - মংগল মূরতি রূপ্ । <br>
+                    রাম লখন সীতা সহিত - হৃদয় বসহু সুরভূপ্ ॥
+                </p>
+            </div>
+        </section>
+        <section class="asthak">
+            <div class="lower">
+                <h2>সংকট মোচন হনুমান্ অষ্টকম্</h2>
+                <h3 id="ashtak-doha">দোহা</h3>
+                <p class="r-asthak">
+                    বাল সময় রবি ভক্ষী লিয়ো তব, <br>
+                    তীনহুং লোক ভয়ো অংধিয়ারোম্ । <br>
+                    তাহি সোং ত্রাস ভয়ো জগ কো, <br>
+                    যহ সংকট কাহু সোং জাত ন টারো । <br>
+                    দেবন আনি করী বিনতী তব,<br>
+                    ছাডবোয়ী দিয়ো রবি কষ্ট নিবারো । <br>
+                    কো নহীং জানত হৈ জগ মেং কপি,<br>
+                    সংকটমোচন নাম তিহারো । কো - 1
+                    <br><br>
+                    বালি কী ত্রাস কপীস বসৈং গিরি,<br>
+                    জাত মহাপ্রভু পংথ নিহারো ।<br>
+                    চৌংকি মহামুনি সাপ দিয়ো তব,<br>
+                    চাহিএ কৌন বিচার বিচারো ।<br>
+                    কৈদ্বিজ রূপ লিবায় মহাপ্রভু,<br>
+                    সো তুম দাস কে সোক নিব-রো । কো - 2
+                    <br><br>
+                    অংগদ কে সংগ লেন গে সিয়,<br>
+                    খোজ কপীস যহ বৈন উচারো ।<br>
+                    জীবত না বচিহৌ হম সো জু,<br>
+                    বিনা সুধি লায়ে ইহাবো পগু ধারো ।<br>
+                    হেরী থকে তট সিংধু সবে তব,<br>
+                    লাএ সিয়া-সুধি প্রাণ উবারো । কো - 3
+                    <br><br>
+                    রাবণ ত্রাস দী সিয় কো সব,<br>
+                    রাক্ষসী সোং কহী সোক নিবারো ।<br>
+                    তাহি সময় হনুমান মহাপ্রভু,<br>
+                    জাএ মহা রজনীচর মরো ।<br>
+                    চাহত সীয় অসোক সোং আগি সু,<br>
+                    দৈ প্রভুমুদ্রিকা সোক নিবারো । কো - 4
+                    <br><br>
+                    বান লগ্য়ো উর লছিমন কে তব,<br>
+                    প্রাণ তজে সূত রাবন মারো ।<br>
+                    লৈ গৃহ বৈদ্য় সুষেন সমেত,<br>
+                    তবৈ গিরি দ্রোণ সু বীর উপারো ।<br>
+                    আনি সজীবন হাথ দিএ তব,<br>
+                    লছিমন কে তুম প্রাণ উবারো । কো - 5
+                    <br><br>
+                    রাবণ জুধ অজান কিয়ো তব,<br>
+                    নাগ কি ফাংস সবৈ সির ডারো ।<br>
+                    শ্রীরঘুনাথ সমেত সবৈ দল,<br>
+                    মোহ ভয়ো যহ সংকট ভারো ।<br>
+                    আনি খগেস তবৈ হনুমান জু,<br>
+                    বংধন কাটি সুত্রাস নিবারো । কো - 6
+                    <br><br>
+                    বংধূ সমেত জবৈ অহিরাবন,<br>
+                    লৈ রঘুনাথ পতাল সিধারো ।<br>
+                    দেবিন্হীং পূজি ভলি বিধি সোং বলি ,<br>
+                    দেউ সবৈ মিলি মংত্র বিচারো ।<br>
+                    জায়ে সহাএ ভয়ো তব হী,<br>
+                    অহিরাবন সৈন্য় সমেত সংহারো । কো - 7
+                    <br><br>
+                    কাজ কিয়ে বডবো দেবন কে তুম,<br>
+                    বীর মহাপ্রভু দেখি বিচারো ।<br>
+                    কৌন সো সংকট মোর গরীব কো,<br>
+                    জো তুমসে নহিং জাত হৈ টারো ।<br>
+                    বেগি হরো হনুমান মহাপ্রভু,<br>
+                    জো কছু সংকট হোএ হমারো । কো - 8
+                </p>
+                <hr>
+                <h3 id="ashtak-final-doha">শেষ দোহা</h3>
+                <p class="asthak-doha">
+                    লাল দেহ লালী লসে, অরু ধরি লাল লংগূর ।<br>
+                    বজ্র দেহ দানব দলন, জয় জয় জয় কপি সূর ॥
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-tag">[ THE STANDARD ]</span>
+                <p class="footer-credit">
+                    Designed &amp; Developed by
+                    <a class="footer-author" href="https://prithwijit.vercel.app/" target="_blank" rel="noopener noreferrer">Prtwkn</a>
+                    <span class="footer-sep">•</span>
+                    © <span id="currentYear">2027</span>
+                </p>
+            </div>
+            <div class="footer-actions">
+                <a class="footer-portfolio-link" href="https://prithwijit.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    <span>Portfolio</span>
+                    <i class="ri-arrow-right-up-line"></i>
+                </a>
+                <div class="footer-socials" aria-label="Social links">
+                    <a href="https://www.instagram.com/prtwkn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                    <a href="https://github.com/Prithwijit4" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="ri-github-line"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
