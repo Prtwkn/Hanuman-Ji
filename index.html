@@ -14,32 +14,32 @@
 <body>
     <header class="site-header">
         <div class="hero-card">
-            <div class="hero-glow" aria-hidden="true"></div>
-            <div class="hero-eyebrow">
-                <span class="hero-dot" aria-hidden="true">•</span>
-                <span class="hero-sub-bn">পাঠ ও শ্রবণ সংকলন</span>
-                <span class="hero-dot" aria-hidden="true">•</span>
+            <span class="om-mark" aria-hidden="true">ॐ</span>
+            <div class="hero-titles">
+                <h1 class="hero-title">Shri Hanuman Chalisa</h1>
+                <p class="hero-subtitle">হনুমান চালীসা ও সংকট মোচন হনুমান্ অষ্টকম্</p>
             </div>
-            <div class="hero-center">
-                <span class="om-mark" aria-hidden="true">ॐ</span>
-                <div class="hero-titles">
-                    <h1 class="hero-title">Shri Hanuman Chalisa</h1>
-                    <p class="hero-subtitle">হনুমান চালীসা ও সংকট মোচন হনুমান্ অষ্টকম্</p>
-                </div>
-                <span class="om-mark" aria-hidden="true">ॐ</span>
-            </div>
-            <div class="hero-divider" aria-hidden="true">
-                <span></span>
-                <i class="ri-sparkling-2-line"></i>
-                <span></span>
-            </div>
+            <span class="om-mark" aria-hidden="true">ॐ</span>
         </div>
     </header>
     <main>
-        <aside class="toc">
+        <div class="mobile-toc-bar">
+            <button id="openTocBtn" class="mobile-toc-btn" type="button">
+                <i class="ri-menu-line"></i>
+                <span>পাঠসূচি</span>
+            </button>
+            <span id="mobileTocCurrent" class="mobile-toc-current">ভজন শুনুন</span>
+        </div>
+        <div id="tocBackdrop" class="toc-backdrop"></div>
+        <aside class="toc" id="tocDrawer">
             <div class="toc-heading">
-                <i class="ri-list-check"></i>
-                <h2>পাঠসূচি</h2>
+                <div class="toc-heading-left">
+                    <i class="ri-list-check"></i>
+                    <h2>পাঠসূচি</h2>
+                </div>
+                <button id="closeTocBtn" class="toc-close" type="button" aria-label="Close">
+                    <i class="ri-close-line"></i>
+                </button>
             </div>
             <div class="toc-group">
                 <h3>ভজন ও শ্রবণ</h3>
@@ -65,17 +65,11 @@
             </div>
             <div class="track-list">
                 <button class="track-btn active" type="button" data-title="শ্রী হনুমান চালীসা" data-src="https://res.cloudinary.com/futwerun/video/upload/v1798785352/hanuman-chaisa.mp3">
-                    <span class="track-info">
-                        <i class="ri-disc-line"></i>
-                        <span>শ্রী হনুমান চালীসা</span>
-                    </span>
+                    <span class="track-info"><i class="ri-disc-line"></i><span>শ্রী হনুমান চালীসা</span></span>
                     <span class="track-status">নির্বাচিত</span>
                 </button>
                 <button class="track-btn" type="button" data-title="সীতা রাম (সঙ্কীর্তন)" data-src="https://res.cloudinary.com/futwerun/video/upload/v1798784859/sita_ram.mp3">
-                    <span class="track-info">
-                        <i class="ri-disc-line"></i>
-                        <span>সীতা রাম</span>
-                    </span>
+                    <span class="track-info"><i class="ri-disc-line"></i><span>সীতা রাম</span></span>
                     <span class="track-status">শুনুন</span>
                 </button>
             </div>
@@ -308,29 +302,31 @@
             </div>
         </section>
     </main>
+    <div class="floating-dock">
+        <button id="dockFontDec" class="dock-btn" type="button">A-</button>
+        <span id="dockFontLabel" class="dock-scale">100%</span>
+        <button id="dockFontInc" class="dock-btn" type="button">A+</button>
+        <button id="dockFontReset" class="dock-btn" type="button">A</button>
+        <span class="dock-divider"></span>
+        <button id="dockThemeBtn" class="dock-btn" type="button" aria-label="Theme">
+            <i class="ri-moon-line"></i>
+        </button>
+    </div>
     <footer class="site-footer">
         <div class="footer-inner">
-            <div class="footer-brand">
-                <span class="footer-tag">[ THE STANDARD ]</span>
-                <p class="footer-credit">
-                    Designed &amp; Developed by
-                    <a class="footer-author" href="https://prithwijit.vercel.app/" target="_blank" rel="noopener noreferrer">Prtwkn</a>
-                    <span class="footer-sep">•</span>
-                    © <span id="currentYear">2027</span>
-                </p>
-            </div>
+            <p>
+                Designed &amp; Developed by
+                <a class="footer-author" href="https://prithwijit.vercel.app/" target="_blank" rel="noopener noreferrer">Prtwkn</a>
+                • © <span id="currentYear">2027</span>
+            </p>
             <div class="footer-actions">
                 <a class="footer-portfolio-link" href="https://prithwijit.vercel.app/" target="_blank" rel="noopener noreferrer">
                     <span>Portfolio</span>
                     <i class="ri-arrow-right-up-line"></i>
                 </a>
-                <div class="footer-socials" aria-label="Social links">
-                    <a href="https://www.instagram.com/prtwkn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                        <i class="ri-instagram-line"></i>
-                    </a>
-                    <a href="https://github.com/Prithwijit4" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                        <i class="ri-github-line"></i>
-                    </a>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/prtwkn/" target="_blank" rel="noopener noreferrer"><i class="ri-instagram-line"></i></a>
+                    <a href="https://github.com/Prithwijit4" target="_blank" rel="noopener noreferrer"><i class="ri-github-line"></i></a>
                 </div>
             </div>
         </div>
